@@ -298,6 +298,7 @@ h1,h2,h3{ font-family: var(--font-display); margin:0; }
 .timeline-period{ font-family: var(--font-mono); font-size:.78rem; color: var(--cyan); margin: 0 0 .4rem; }
 .timeline-content h3{ font-size: 1.2rem; margin-bottom:.25rem; }
 .timeline-org{ color: var(--clay); font-size:.92rem; margin: 0 0 .8rem; font-weight:500; }
+.timeline-content p:not([class]){ color: rgba(250,247,242,0.72); font-size:.94rem; margin:.8rem 0; }
 .timeline-content ul{ display:flex; flex-direction:column; gap:.45rem; }
 .timeline-content li{
   color: rgba(250,247,242,0.72); font-size:.94rem; padding-left:1.1rem; position:relative;
